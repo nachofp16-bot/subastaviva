@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-02T05:37:47.250547",
-  "fecha": "02/12/2026 05:37:47",
+  "generado": "2026-12-03T10:04:11.381124",
+  "fecha": "03/12/2026 10:04:11",
   "subastas": [
     {
       "titulo": "SUBASTA SUB-JA-2026-268227",
@@ -286,22 +286,6 @@
       "tasacion": "0,00 €",
       "puja_minima": "Sin puja mínima",
       "deposito": "4.047,71 €"
-    },
-    {
-      "titulo": "SUBASTA SUB-RC-2026-46691001002 (3 lotes)",
-      "autoridad": "Ayuntamiento de Vallada - Vallada",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 07/12/2026 a las 18:00:00]",
-      "descripcion": "Subasta con varios lotes. Lote 1: FINCA REGISTRAL 6819 DE DEL PARQUE ESTRATÉGICO EMPRESARIAL DE VALLADA - VALPARK- Lote 2: FINCA REGISTRAL 6823 DEL PARQUE ESTRATÉGICO EMPRESARIAL DE VALLADA - VALPARK- Lote 3: FINCA REGISTRAL 7112 DEL PARQUE ESTRATÉGICO EMPRESARIAL DE VALLADA - VALPARK-",
-      "fecha_fin": "07/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-RC-2026-46691001002&idBus=YnZzaUw5NmgrTG9zSGxNMWdVTW84RjhDc2dWK3U2cGpHM0h4cE82d3Nyakd1eEpBdkpsbGpEMVpoeXFubVI3TGhUem02ekZXSE5OUjRwRVFPdU9JL2FQcjNrdGhib1JZaXpSbk5LbVc5MjJvQkJScVIzeFpNbjVUTjEwbmdjSWlDQmdDR3ZCSkF4Wm1CQklpUk4vSWsxUHR0OGVQamlDN2RvcW5JdjVncGJNY2xmVzN2M29BODl5REVYaCs3enJZaFlENWp6Z1JjalNNa3JvdTNRRmNVdUNhc3FoVm9KYkNIRjVlb3ZlNWJqdHpaMFFPKzhRRXlobm0xNkhldURMSGZQa01HWkF5bEZXWFhMR3orM2dINDV1V2R4c1JwVWlacjRjYlBDSnNhbERWYi9qZ3RySW5pSlFnbmhLWWQrUUJQL21NQnVBWjNXeTBjbk8wUzcwSU5LYVVCWUxVeU45emJ6bnBEY2JRQm9jPQ,,--500",
-      "id": "SUB-RC-2026-46691001002",
-      "es_vivienda": false,
-      "municipio": "",
-      "provincia": "Valencia",
-      "valor_subasta": "Ver valor de subasta en cada lote(los lotes se subastan de forma independiente)",
-      "tasacion": "Ver valor de tasación en cada lote(los lotes se subastan de forma independiente)",
-      "puja_minima": "Ver puja mínima de cada lote(adjudicación independiente)",
-      "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268918",
@@ -1903,23 +1887,6 @@
       "deposito": "22.510,00 €"
     },
     {
-      "titulo": "SUBASTA SUB-JA-2026-269534",
-      "autoridad": "Sec. Civil e Inst. TI Majadahonda. Plz.n 3 - MAJADAHONDA",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]",
-      "descripcion": "FINCA Nº 444 DEL REGISTRO DE LA PROPIEDAD Nº 2 DE MAJADAHONDA, DIRECCION CALLE SAN MATEO Nº1, PLANTA 1º, PUERTA B, 28220 DE MAJADAHONDA",
-      "fecha_fin": "21/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269534&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZWJ5RjVkRmhuV2tLaWZlM1ZXRFdINVp1eFlIUCtIZ3hzQWRESWxqampWb0JSTWViK3o5OExmMmZEbXNEVElYYVNOWlV1UDRXc0pZQjFrQnRSMEd6eUJRMFQvcVlqZlozdTEvTUtRL0Q5US9uaXlHR1RRNkQvRjMxYnhuQmYwSE1BT2orcVplT3A2RWJZMXV1NEZLb2w3YkVlbzg2Y21qMkNYczlFeTVWZThTK0thYzRiYkR5eXh4WFVTWkFwa0w2QmlCMGI4azZYUjZhUFp0eTIwLzJjWlVXWk8xaEZ2cEN2RThwektyUXNzaEtONnJOZGVISFIrenBBd2dDSmdxUkVmRWdoaDhZeXpKVFZiRURLdkR5UWc4RGFaR1NUZ3R5blpkN29PTktuVVJ4RTJhdC9FcEVtNUozMkVnOURUT1FFcHpJK2tUQ0Q0SFZGVXNmRyt6NlNzPQ,,--500",
-      "id": "SUB-JA-2026-269534",
-      "es_vivienda": true,
-      "municipio": "",
-      "provincia": "Madrid",
-      "cantidad_reclamada": "233.335,04 €",
-      "valor_subasta": "284.155,39 €",
-      "tasacion": "284.155,39 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "56.831,07 €"
-    },
-    {
       "titulo": "SUBASTA SUB-JV-2026-269091",
       "autoridad": "Sección Civil TI Madrid. Plz.n 83 - MADRID",
       "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]",
@@ -2698,6 +2665,22 @@
       "tasacion": "877.504,14 €",
       "puja_minima": "614.252,90 €",
       "deposito": "43.875,21 €"
+    },
+    {
+      "titulo": "SUBASTA SUB-NN-2026-1656075 (13 lotes)",
+      "autoridad": "Notaría de Francisca Aloy Martorell - Barcelona",
+      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 12/12/2026 a las 15:32:14]",
+      "descripcion": "Subasta con varios lotes. Lote 1: Ver detalle en contenido subasta Lote 2: Ver detalle en contenido subasta Lote 3: Ver detalle en contenido subasta Lote 4: Ver detalle en contenido subasta Lote 5: Ver detalle en contenido subasta Lote 6: Ver detalle en contenido subasta Lote 7: Ver detalle en contenido subasta Lote 8: Ver detalle en contenido subasta Lote 9: Ver detalle en contenido subasta Lote 10: Ver detalle en contenido subasta Lote 11: Ver detalle en contenido subasta Lote 12: Ver detalle en contenido subasta Lote 13: Ver detalle en contenido subasta",
+      "fecha_fin": "12/12/2026 15:32:14",
+      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-NN-2026-1656075&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZmp4RHZhcVYzZzlkaTV2STZORmpNNmNyZnV5ZkxZTkJISTR1TjNIMENoSGdQSHlNRkErRm52aG1xMkFVNjFBbEZ4QXc4eTJQck9PL2NEUHNuRktHRFAyc0Z2cFdOam4xWUxsUGYyTE9CRlZ0TkduRTN0MURqamZWVGhMcHVhK2FMQU1iWGoxQzF1RHNyS05UNytQT2xOcVcyelNYbm9QTXlkKzlCc242cXVQbmd2Q0lTTVRtQ0VtQmVvVjhPVXVIcDBFcGRSRFhEVDFwc1VHTWNsTm5CNENnbDJLS3RpNy90bDRIY2o2cUw1U040dU1DSUg4MzVrUGZQM2d1VFJnUEpLVkh6cmpGc2tvaWJ1dVI0U29aKys3VzdNYWNRZGx4T2FnY3ZIU0psTU51L2pmc0s3clFpZUxWUmpwTnErRm5XR1FvdGtXZWttTTlXUFIzVHJOS2VBPQ,,--500",
+      "id": "SUB-NN-2026-1656075",
+      "es_vivienda": false,
+      "municipio": "Contenido Subasta",
+      "provincia": "Barcelona",
+      "valor_subasta": "Ver valor de subasta en cada lote(los lotes se subastan de forma independiente)",
+      "tasacion": "Ver valor de tasación en cada lote(los lotes se subastan de forma independiente)",
+      "puja_minima": "Ver puja mínima de cada lote(adjudicación independiente)",
+      "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268056",
@@ -4377,23 +4360,6 @@
       "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
     },
     {
-      "titulo": "SUBASTA SUB-JA-2026-268875",
-      "autoridad": "Sección Civil TI Torrevieja. Plz.n 5 - TORREVIEJA",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 09/12/2026 a las 18:00:00]",
-      "descripcion": "Finca 109.508. URBANA.- SESENTA Y NUEVE.- Vivienda en planta tercera, tipo DOS, de Edificio denominado \"PUERTO III\", sito en el casco urbano de Torrevieja, entre las calles particular, Bilbao y Ciudad de Barcelona. Tiene su entrada por la escalera zona DOS de la calle Bilbao. Ocupa una superficie útil de CUARENTA Y CUATRO METROS, CINCUENTA Y DOS DECÍMETROS CUADRADOS y construida con inclusión en elementos comunes, CINCUENTA Y OCHO METROS, TRES DECÍMETROS CUADRADOS, distribuida en varias dependencias y servicios. Linda: Norte, calle particular; Sur, zona común; Este, vivienda tipo uno de su misma planta; y al Oeste, vivienda tipo tres de su misma planta y en parte patio de luces. CUOTA DE PARTICIPACIÓN: Le corresponde una cuota de cero enteros cuarenta y ocho centésimas por ciento, (O'48%). Estado constructivo: Obra nueva terminada",
-      "fecha_fin": "09/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268875&idBus=cmN4VGgycVZtckZ2NG9jRk1pNGptSlVGeU1UUGs3bVZueEdtK3VRdXd6ZmFxeC9jbUtXWlZTVjB0SklqbnZacGZZVlVJcGJpM3ZhTXZJK0MweEp1ZnVsTzhMWTRwWTZ5YWtNNHRtc2h2dDVzb1dmMHhpd0NOVHJiOVViOWNTVHZiUk5FdnVKZDJzdFRoUlZWb1Y4UGF3c29qcFpHbjRZL3A1YXFUaktVUkx2aFFiQmdTZm5IbHJsMDNLSGFnTUgyTFB5QVo2L0x3ZTZWSlN5NjQ5OFljcWx1dnFmZ1pFbmp0bnJZd3c1NkJFN2ttS2ErSHQ5ZFh1aHVKSjdkSmpxVTBKNjl2VE14RDE3L2EvSmtMSG5tVHU5VDNjUXpGcFQ0QkNmRllMVitNUitsZjBDUUtjQlRuMk9NOUNzVW52RjVXSnAxZDFUTlhCQ040bTlCOTEyTlVXVC9ZTDM3Ry9HU3ZZbWJJL3VibEdJPQ,,--500",
-      "id": "SUB-JA-2026-268875",
-      "es_vivienda": true,
-      "municipio": "Planta Tercera",
-      "provincia": "Alicante",
-      "cantidad_reclamada": "15.900,91 €",
-      "valor_subasta": "25.480,00 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "1.274,00 €"
-    },
-    {
       "titulo": "SUBASTA SUB-JA-2026-268915",
       "autoridad": "Servicio de Gestión Subastas de Alicante - ALICANTE/ALACANT",
       "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 09/12/2026 a las 18:00:00]",
@@ -5253,23 +5219,6 @@
       "tasacion": "0,00 €",
       "puja_minima": "Sin puja mínima",
       "deposito": "13.595,15 €"
-    },
-    {
-      "titulo": "SUBASTA SUB-JA-2025-251851",
-      "autoridad": "JUZGADO 1 INSTANCIA 1 - TORREMOLINOS",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 03/12/2026 a las 18:00:00]",
-      "descripcion": "ETJ 673/16",
-      "fecha_fin": "03/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2025-251851&idBus=cmN4VGgycVZtckZ2NG9jRk1pNGptTDRwbU9WekxaZ1BYeHpxSzZiSXBHY1ByUGVkejFxOFdReVRjOEErd0x3QkUxWkE0cmtQbWZpNkpnY0R2SFJid2ErallVZFp1OHNWNVpKMG1GWkhDN2VIMXY0dTNqL1hSSGF1ME5rVWJ6VXRENmpoSkxRZlYyN2pWOXFCSkJmMzZVWFRTZTRSY09zeDdPM0dlZ3BDUEozVVYvT1NlMlg2dmxjOHJ2MnEzb2RMQzd3K1Fjdm1IeUoycVVXL21OeGE5b0V0SUVzSUMzT0dCcnZXdHRSWnVqRnQxYVlEaHA3RjlMR2U5Q2pxZEppdVBmVmZhWEFwZ3dYZGFaODdlV28rVTljeXBick5GbzZEaTRkZU04cEEvQXpPNVJadjZVdVVUdUprU1VRNTU5K2NVNWlNdW9aeXhueDdtYmhSQVFLWHFPTzZGeFl6K0kzMFRUK1pSb0plOXhNPQ,,--500",
-      "id": "SUB-JA-2025-251851",
-      "es_vivienda": false,
-      "municipio": "",
-      "provincia": "Málaga",
-      "cantidad_reclamada": "3.692,81 €",
-      "valor_subasta": "83.000,00 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "4.150,00 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-266093 (3 lotes)",
