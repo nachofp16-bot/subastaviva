@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-04T16:48:25.467938",
-  "fecha": "04/12/2026 16:48:25",
+  "generado": "2026-12-05T16:58:45.462940",
+  "fecha": "05/12/2026 16:58:45",
   "subastas": [
     {
       "titulo": "SUBASTA SUB-AT-2026-26R2886001597",
@@ -2641,7 +2641,12 @@
       "id": "SUB-JA-2026-267873",
       "es_vivienda": true,
       "municipio": "Igualada",
-      "provincia": "Barcelona"
+      "provincia": "Barcelona",
+      "cantidad_reclamada": "159.788,59 €",
+      "valor_subasta": "238.470,00 €",
+      "tasacion": "238.470,00 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "11.923,50 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-267921",
@@ -3073,7 +3078,12 @@
       "id": "SUB-JA-2026-256915",
       "es_vivienda": true,
       "municipio": "",
-      "provincia": "Barcelona"
+      "provincia": "Barcelona",
+      "cantidad_reclamada": "59.452,28 €",
+      "valor_subasta": "94.852,97 €",
+      "tasacion": "0,00 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "4.742,64 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-260364",
