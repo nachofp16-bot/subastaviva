@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-12T01:21:24.174325",
-  "fecha": "12/12/2026 01:21:24",
+  "generado": "2026-12-12T23:55:24.584887",
+  "fecha": "12/12/2026 23:55:24",
   "subastas": [
     {
       "titulo": "SUBASTA SUB-JA-2026-268205",
@@ -29,7 +29,12 @@
       "id": "SUB-JA-2024-237594",
       "es_vivienda": false,
       "municipio": "El Sótano",
-      "provincia": "Valencia"
+      "provincia": "Valencia",
+      "cantidad_reclamada": "211.453,92 €",
+      "valor_subasta": "16.649,55 €",
+      "tasacion": "16.649,55 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "832,47 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268127",
@@ -75,7 +80,12 @@
       "id": "SUB-JA-2026-268710",
       "es_vivienda": true,
       "municipio": "La Cuarta",
-      "provincia": "Valencia"
+      "provincia": "Valencia",
+      "cantidad_reclamada": "263.036,08 €",
+      "valor_subasta": "214.547,23 €",
+      "tasacion": "0,00 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "21.454,72 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268853",
@@ -104,7 +114,12 @@
       "id": "SUB-JA-2026-268592",
       "es_vivienda": false,
       "municipio": "",
-      "provincia": "Valencia"
+      "provincia": "Valencia",
+      "cantidad_reclamada": "14.293,52 €",
+      "valor_subasta": "14.926,96 €",
+      "tasacion": "14.926,96 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "746,34 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268948",
@@ -116,7 +131,12 @@
       "id": "SUB-JA-2026-268948",
       "es_vivienda": true,
       "municipio": "Valencia",
-      "provincia": "Valencia"
+      "provincia": "Valencia",
+      "cantidad_reclamada": "232.651,99 €",
+      "valor_subasta": "232.760,00 €",
+      "tasacion": "0,00 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "11.638,00 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-269089",
@@ -1740,22 +1760,6 @@
       "deposito": "3.155,00 €"
     },
     {
-      "titulo": "SUBASTA SUB-NN-2026-1656075 (13 lotes)",
-      "autoridad": "Notaría de Francisca Aloy Martorell - Barcelona",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 12/12/2026 a las 15:32:14]",
-      "descripcion": "Subasta con varios lotes. Lote 1: Ver detalle en contenido subasta Lote 2: Ver detalle en contenido subasta Lote 3: Ver detalle en contenido subasta Lote 4: Ver detalle en contenido subasta Lote 5: Ver detalle en contenido subasta Lote 6: Ver detalle en contenido subasta Lote 7: Ver detalle en contenido subasta Lote 8: Ver detalle en contenido subasta Lote 9: Ver detalle en contenido subasta Lote 10: Ver detalle en contenido subasta Lote 11: Ver detalle en contenido subasta Lote 12: Ver detalle en contenido subasta Lote 13: Ver detalle en contenido subasta",
-      "fecha_fin": "12/12/2026 15:32:14",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-NN-2026-1656075&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZmp4RHZhcVYzZzlkaTV2STZORmpNNmNyZnV5ZkxZTkJISTR1TjNIMENoSGdQSHlNRkErRm52aG1xMkFVNjFBbEZ4QXc4eTJQck9PL2NEUHNuRktHRFAyc0Z2cFdOam4xWUxsUGYyTE9CRlZ0TkduRTN0MURqamZWVGhMcHVhK2FMQU1iWGoxQzF1RHNyS05UNytQT2xOcVcyelNYbm9QTXlkKzlCc242cXVQbmd2Q0lTTVRtQ0VtQmVvVjhPVXVIcDBFcGRSRFhEVDFwc1VHTWNsTm5CNENnbDJLS3RpNy90bDRIY2o2cUw1U040dU1DSUg4MzVrUGZQM2d1VFJnUEpLVkh6cmpGc2tvaWJ1dVI0U29aKys3VzdNYWNRZGx4T2FnY3ZIU0psTU51L2pmc0s3clFpZUxWUmpwTnErRm5XR1FvdGtXZWttTTlXUFIzVHJOS2VBPQ,,--500",
-      "id": "SUB-NN-2026-1656075",
-      "es_vivienda": false,
-      "municipio": "Contenido Subasta",
-      "provincia": "Barcelona",
-      "valor_subasta": "Ver valor de subasta en cada lote(los lotes se subastan de forma independiente)",
-      "tasacion": "Ver valor de tasación en cada lote(los lotes se subastan de forma independiente)",
-      "puja_minima": "Ver puja mínima de cada lote(adjudicación independiente)",
-      "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
-    },
-    {
       "titulo": "SUBASTA SUB-JA-2026-255765",
       "autoridad": "Sección Civil TI Granollers. Plz.n 3 - GRANOLLERS",
       "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]",
@@ -2171,11 +2175,7 @@
       "id": "SUB-AT-2026-26R0886001371",
       "es_vivienda": true,
       "municipio": "",
-      "provincia": "Barcelona",
-      "valor_subasta": "18.206,45 €",
-      "tasacion": "18.206,45 €",
-      "puja_minima": "1.820,64 €",
-      "deposito": "910,32 €"
+      "provincia": "Barcelona"
     },
     {
       "titulo": "SUBASTA SUB-AT-2026-26R0886001432",
@@ -2187,11 +2187,7 @@
       "id": "SUB-AT-2026-26R0886001432",
       "es_vivienda": true,
       "municipio": "Vilafranca Del Penedes-Barcelona",
-      "provincia": "Barcelona",
-      "valor_subasta": "63.453,66 €",
-      "tasacion": "63.453,66 €",
-      "puja_minima": "6.345,37 €",
-      "deposito": "3.172,68 €"
+      "provincia": "Barcelona"
     },
     {
       "titulo": "SUBASTA SUB-AT-2026-26R2886001651",
@@ -2627,7 +2623,12 @@
       "id": "SUB-JA-2026-268542",
       "es_vivienda": true,
       "municipio": "Mataró",
-      "provincia": "Barcelona"
+      "provincia": "Barcelona",
+      "cantidad_reclamada": "1.886.667,64 €",
+      "valor_subasta": "Ver valor de subasta en cada lote(los lotes se subastan de forma independiente)",
+      "tasacion": "Ver valor de tasación en cada lote(los lotes se subastan de forma independiente)",
+      "puja_minima": "Ver puja mínima de cada lote(adjudicación independiente)",
+      "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
     },
     {
       "titulo": "SUBASTA SUB-JA-2024-233678",
@@ -3602,7 +3603,12 @@
       "id": "SUB-JA-2026-269507",
       "es_vivienda": true,
       "municipio": "",
-      "provincia": "Alicante"
+      "provincia": "Alicante",
+      "cantidad_reclamada": "162.931,32 €",
+      "valor_subasta": "271.902,98 €",
+      "tasacion": "0,00 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "13.595,15 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-267701",
