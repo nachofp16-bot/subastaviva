@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-11T01:21:53.351709",
-  "fecha": "11/12/2026 01:21:53",
+  "generado": "2026-12-12T01:21:24.174325",
+  "fecha": "12/12/2026 01:21:24",
   "subastas": [
     {
       "titulo": "SUBASTA SUB-JA-2026-268205",
@@ -29,12 +29,7 @@
       "id": "SUB-JA-2024-237594",
       "es_vivienda": false,
       "municipio": "El Sótano",
-      "provincia": "Valencia",
-      "cantidad_reclamada": "211.453,92 €",
-      "valor_subasta": "16.649,55 €",
-      "tasacion": "16.649,55 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "832,47 €"
+      "provincia": "Valencia"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268127",
@@ -80,12 +75,7 @@
       "id": "SUB-JA-2026-268710",
       "es_vivienda": true,
       "municipio": "La Cuarta",
-      "provincia": "Valencia",
-      "cantidad_reclamada": "263.036,08 €",
-      "valor_subasta": "214.547,23 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "21.454,72 €"
+      "provincia": "Valencia"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268853",
@@ -114,12 +104,7 @@
       "id": "SUB-JA-2026-268592",
       "es_vivienda": false,
       "municipio": "",
-      "provincia": "Valencia",
-      "cantidad_reclamada": "14.293,52 €",
-      "valor_subasta": "14.926,96 €",
-      "tasacion": "14.926,96 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "746,34 €"
+      "provincia": "Valencia"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268948",
@@ -131,12 +116,7 @@
       "id": "SUB-JA-2026-268948",
       "es_vivienda": true,
       "municipio": "Valencia",
-      "provincia": "Valencia",
-      "cantidad_reclamada": "232.651,99 €",
-      "valor_subasta": "232.760,00 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "11.638,00 €"
+      "provincia": "Valencia"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-269089",
@@ -655,6 +635,23 @@
       "tasacion": "35.000,00 €",
       "puja_minima": "17.500,00 €",
       "deposito": "1.750,00 €"
+    },
+    {
+      "titulo": "SUBASTA SUB-JA-2025-246146",
+      "autoridad": "JUZGADO 1 INSTANCIA 45 - MADRID",
+      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 13/12/2026 a las 04:14:35]",
+      "descripcion": "FINCA REGISTRAL Nº2213  SITA EN C/BARCO Nº27 MADRID",
+      "fecha_fin": "13/12/2026 04:14:35",
+      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2025-246146&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZWJ5RjVkRmhuV2tLaWZlM1ZXRFdINVp1eFlIUCtIZ3hzQWRESWxqampWb0JSTWViK3o5OExmMmZEbXNEVElYYVNOWlV1UDRXc0pZQjFrQnRSMEd6eUJRMFQvcVlqZlozdTEvTUtRL0Q5US9uaXlHR1RRNkQvRjMxYnhuQmYwSE1BT2orcVplT3A2RWJZMXV1NEZLb2w3YkVlbzg2Y21qMkNYczlFeTVWZThTK0thYzRiYkR5eXh4WFVTWkFwa0w2QmlCMGI4azZYUjZhUFp0eTIwLzJjWlVXWk8xaEZ2cEN2RThwektyUXNzaEtONnJOZGVISFIrenBBd2dDSmdxUkVmRWdoaDhZeXpKVFZiRURLdkR5UWc4RGFaR1NUZ3R5blpkN29PTktuVVJ4RTJhdC9FcEVtNUozMkVnOURUT1FFcHpJK2tUQ0Q0SFZGVXNmRyt6NlNzPQ,,--500",
+      "id": "SUB-JA-2025-246146",
+      "es_vivienda": false,
+      "municipio": "",
+      "provincia": "Madrid",
+      "cantidad_reclamada": "6.953,30 €",
+      "valor_subasta": "325.095,43 €",
+      "tasacion": "325.095,43 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "16.254,77 €"
     },
     {
       "titulo": "SUBASTA SUB-AT-2026-26R4186001368",
@@ -1810,23 +1807,6 @@
       "deposito": "13.700,96 €"
     },
     {
-      "titulo": "SUBASTA SUB-JA-2026-267460",
-      "autoridad": "Sección Civil e Instruc TI Vilanova i la Geltrú. Plz.n 3 - VILANOVA I LA GELTRU",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]",
-      "descripcion": "LOTE ÚNICO ( TRES FINCAS) : Registro de la Propiedad de Sitges, Tomo: 1948 Libro: 614, FINCA N.º 287452 (folio 13), FINCA N.º 28746 (folio 16), FINCA N.º 28747 (folio 19)",
-      "fecha_fin": "14/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267460&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZmp4RHZhcVYzZzlkaTV2STZORmpNNmNyZnV5ZkxZTkJISTR1TjNIMENoSGdQSHlNRkErRm52aG1xMkFVNjFBbEZ4QXc4eTJQck9PL2NEUHNuRktHRFAyc0Z2cFdOam4xWUxsUGYyTE9CRlZ0TkduRTN0MURqamZWVGhMcHVhK2FMQU1iWGoxQzF1RHNyS05UNytQT2xOcVcyelNYbm9QTXlkKzlCc242cXVQbmd2Q0lTTVRtQ0VtQmVvVjhPVXVIcDBFcGRSRFhEVDFwc1VHTWNsTm5CNENnbDJLS3RpNy90bDRIY2o2cUw1U040dU1DSUg4MzVrUGZQM2d1VFJnUEpLVkh6cmpGc2tvaWJ1dVI0U29aKys3VzdNYWNRZGx4T2FnY3ZIU0psTU51L2pmc0s3clFpZUxWUmpwTnErRm5XR1FvdGtXZWttTTlXUFIzVHJOS2VBPQ,,--500",
-      "id": "SUB-JA-2026-267460",
-      "es_vivienda": false,
-      "municipio": "",
-      "provincia": "Barcelona",
-      "cantidad_reclamada": "753.369,63 €",
-      "valor_subasta": "1.877.738,33 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "93.886,91 €"
-    },
-    {
       "titulo": "SUBASTA SUB-JA-2026-267557",
       "autoridad": "Sección Civil e Instrucción TI Martorell. Plz.n 7 - MARTORELL",
       "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]",
@@ -1842,23 +1822,6 @@
       "tasacion": "0,00 €",
       "puja_minima": "Sin puja mínima",
       "deposito": "12.027,94 €"
-    },
-    {
-      "titulo": "SUBASTA SUB-JA-2026-267873",
-      "autoridad": "Sección Civil e Instrucción TI Igualada. Plz.n 3 - IGUALADA",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]",
-      "descripcion": "DESCRIPCIÓN DE LA FINCA HIPOTECADA: URBANA.- LOCAL NÚMERO VEINTIUNO.- Destinado a vivienda, está situado en la tercera planta alta de la casa sin número, hoy número 1, en Igualada, calles de las Gardenias y Jazmín.",
-      "fecha_fin": "14/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267873&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZmp4RHZhcVYzZzlkaTV2STZORmpNNmNyZnV5ZkxZTkJISTR1TjNIMENoSGdQSHlNRkErRm52aG1xMkFVNjFBbEZ4QXc4eTJQck9PL2NEUHNuRktHRFAyc0Z2cFdOam4xWUxsUGYyTE9CRlZ0TkduRTN0MURqamZWVGhMcHVhK2FMQU1iWGoxQzF1RHNyS05UNytQT2xOcVcyelNYbm9QTXlkKzlCc242cXVQbmd2Q0lTTVRtQ0VtQmVvVjhPVXVIcDBFcGRSRFhEVDFwc1VHTWNsTm5CNENnbDJLS3RpNy90bDRIY2o2cUw1U040dU1DSUg4MzVrUGZQM2d1VFJnUEpLVkh6cmpGc2tvaWJ1dVI0U29aKys3VzdNYWNRZGx4T2FnY3ZIU0psTU51L2pmc0s3clFpZUxWUmpwTnErRm5XR1FvdGtXZWttTTlXUFIzVHJOS2VBPQ,,--500",
-      "id": "SUB-JA-2026-267873",
-      "es_vivienda": true,
-      "municipio": "Igualada",
-      "provincia": "Barcelona",
-      "cantidad_reclamada": "159.788,59 €",
-      "valor_subasta": "238.470,00 €",
-      "tasacion": "238.470,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "11.923,50 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-267921",
@@ -1910,23 +1873,6 @@
       "tasacion": "0,00 €",
       "puja_minima": "Sin puja mínima",
       "deposito": "11.028,50 €"
-    },
-    {
-      "titulo": "SUBASTA SUB-JA-2026-268539",
-      "autoridad": "Sección Civil e Instrucción TI Igualada. Plz.n 3 - IGUALADA",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]",
-      "descripcion": "FINCA URBANA TERRENO O SOLAR PARA EDIFICAR,Sito en término de Piera, partida \"Can Canals\" de superfície OCHOCIENTOS DOS METROS NOVENTA Y CINCO DECIMETROS CUADRADOS equivalentes a veintiún mil doscientos cincuenta y dos con cuarenta y ocho palmos, todo cuadrados y que corresponde a la PARCELA NOVECIENTOS NOVENTA Y OCHO-B,Carrer del Bosc, número ciento seis de la Urbanización Can Canals,",
-      "fecha_fin": "14/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268539&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZmp4RHZhcVYzZzlkaTV2STZORmpNNmNyZnV5ZkxZTkJISTR1TjNIMENoSGdQSHlNRkErRm52aG1xMkFVNjFBbEZ4QXc4eTJQck9PL2NEUHNuRktHRFAyc0Z2cFdOam4xWUxsUGYyTE9CRlZ0TkduRTN0MURqamZWVGhMcHVhK2FMQU1iWGoxQzF1RHNyS05UNytQT2xOcVcyelNYbm9QTXlkKzlCc242cXVQbmd2Q0lTTVRtQ0VtQmVvVjhPVXVIcDBFcGRSRFhEVDFwc1VHTWNsTm5CNENnbDJLS3RpNy90bDRIY2o2cUw1U040dU1DSUg4MzVrUGZQM2d1VFJnUEpLVkh6cmpGc2tvaWJ1dVI0U29aKys3VzdNYWNRZGx4T2FnY3ZIU0psTU51L2pmc0s3clFpZUxWUmpwTnErRm5XR1FvdGtXZWttTTlXUFIzVHJOS2VBPQ,,--500",
-      "id": "SUB-JA-2026-268539",
-      "es_vivienda": false,
-      "municipio": "Piera",
-      "provincia": "Barcelona",
-      "cantidad_reclamada": "58.103,64 €",
-      "valor_subasta": "209.400,00 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "10.470,00 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268543",
@@ -2681,12 +2627,7 @@
       "id": "SUB-JA-2026-268542",
       "es_vivienda": true,
       "municipio": "Mataró",
-      "provincia": "Barcelona",
-      "cantidad_reclamada": "1.886.667,64 €",
-      "valor_subasta": "Ver valor de subasta en cada lote(los lotes se subastan de forma independiente)",
-      "tasacion": "Ver valor de tasación en cada lote(los lotes se subastan de forma independiente)",
-      "puja_minima": "Ver puja mínima de cada lote(adjudicación independiente)",
-      "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
+      "provincia": "Barcelona"
     },
     {
       "titulo": "SUBASTA SUB-JA-2024-233678",
@@ -3661,12 +3602,7 @@
       "id": "SUB-JA-2026-269507",
       "es_vivienda": true,
       "municipio": "",
-      "provincia": "Alicante",
-      "cantidad_reclamada": "162.931,32 €",
-      "valor_subasta": "271.902,98 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "13.595,15 €"
+      "provincia": "Alicante"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-267701",
@@ -3735,6 +3671,23 @@
       "tasacion": "Ver valor de tasación en cada lote(los lotes se subastan de forma independiente)",
       "puja_minima": "Ver puja mínima de cada lote(adjudicación independiente)",
       "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
+    },
+    {
+      "titulo": "SUBASTA SUB-JA-2026-268759",
+      "autoridad": "Sección Civil TI Torrevieja. Plz.n 2 - TORREVIEJA",
+      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 26/12/2026 a las 22:46:21]",
+      "descripcion": "Finca registral nº 114.795, inscrita en el Registro de la Propiedad nº 2 de Torrevieja, al tomo 2.787, libro 1.648, folio 13.\n           URBANA.- NÚMERO DOCE.- En Torrevieja, calle San Pascual, número ciento cinco, por donde tiene su entrada, formando parte del edificio denominado \"CARILO\", Vivienda en planta tercera tipo G-H, se accede a ella desde el zaguán común del edificio a través de la escalera y ascensor común del mismo. Tiene una superficie construida de ciento veintitrés metros veintitrés decímetros cuadrados, y útil de ochenta y ocho metros sesenta decímetros cuadrados. Se compone de varias dependencias y servicios, y linda según se entra a la misma: derecha, vuelos de la calle San Pascual, a la que da su fachada; izquierda, patio de luces y escalera común del edificio; fondo, José Dolón Torregrosa; y frente, pasillo de acceso común y vivienda tipo H de esta planta. Anejos: A esta vivienda le corresponde como anejo inseparable el trastero número dos-tres, sito en la planta sótano del edificio, que tiene una superficie ocho metros sesenta y tres decímetros cuadrados, es el segundo de la derecha, según se entra al local de trasteros.",
+      "fecha_fin": "26/12/2026 22:46:21",
+      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268759&idBus=cmN4VGgycVZtckZ2NG9jRk1pNGptSlVGeU1UUGs3bVZueEdtK3VRdXd6ZmFxeC9jbUtXWlZTVjB0SklqbnZacGZZVlVJcGJpM3ZhTXZJK0MweEp1ZnVsTzhMWTRwWTZ5YWtNNHRtc2h2dDVzb1dmMHhpd0NOVHJiOVViOWNTVHZiUk5FdnVKZDJzdFRoUlZWb1Y4UGF3c29qcFpHbjRZL3A1YXFUaktVUkx2aFFiQmdTZm5IbHJsMDNLSGFnTUgyTFB5QVo2L0x3ZTZWSlN5NjQ5OFljcWx1dnFmZ1pFbmp0bnJZd3c1NkJFN2ttS2ErSHQ5ZFh1aHVKSjdkSmpxVTBKNjl2VE14RDE3L2EvSmtMSG5tVHU5VDNjUXpGcFQ0QkNmRllMVitNUitsZjBDUUtjQlRuMk9NOUNzVW52RjVXSnAxZDFUTlhCQ040bTlCOTEyTlVXVC9ZTDM3Ry9HU3ZZbWJJL3VibEdJPQ,,--500",
+      "id": "SUB-JA-2026-268759",
+      "es_vivienda": true,
+      "municipio": "Torrevieja",
+      "provincia": "Alicante",
+      "cantidad_reclamada": "162.769,30 €",
+      "valor_subasta": "144.421,86 €",
+      "tasacion": "0,00 €",
+      "puja_minima": "Sin puja mínima",
+      "deposito": "7.221,09 €"
     },
     {
       "titulo": "SUBASTA SUB-AT-2026-26R2886001661",
@@ -3904,23 +3857,6 @@
       "tasacion": "12.113,01 €",
       "puja_minima": "10.000,00 €",
       "deposito": "605,65 €"
-    },
-    {
-      "titulo": "SUBASTA SUB-JV-2025-247450",
-      "autoridad": "JUZGADO 1 INSTANCIA 18 - MALAGA",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 11/12/2026 a las 03:04:18]",
-      "descripcion": "¿URBANA: FINCA NÚMERO VEINTICINCO. Vivienda A. situada en la planta quinta del Edificio en esta ciudad en el Polígono conocido por Carretera de Cártama, Parcela VI-Tre, hoy Avenida José Ortega y Gasset número 8. Tiene acceso por el portal de la derecha del inmueble, con una superficie construida de ciento cuarenta y ocho metros cuadrados y útil de ciento doce metros con noventa y cinco decímetros cuadrados. Consta de vestíbulo, estar-comedor con terraza, cocina con lavadero y tendederos, tres dormitorios, cuarto de baño, cuarto de aseo, despacho y pasillo de enlace. Linda, vista desde su entrada: Frente, descansillo de escaleras y ascensor, patio y vivienda B de esta planta; Derecha, fachada posterior del Edificio; izquierda, vivienda B de eta planta y fachada frontal del inmueble; y fondo, vivienda A-uno de esta planta¿; inscrita en el Registro de la Propiedad nº 4 de Málaga al Tomo 1989, Libro 207, Folio 197, finca registral nº 8.660/A.\"",
-      "fecha_fin": "11/12/2026 03:04:18",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JV-2025-247450&idBus=cmN4VGgycVZtckZ2NG9jRk1pNGptTDRwbU9WekxaZ1BYeHpxSzZiSXBHY1ByUGVkejFxOFdReVRjOEErd0x3QkUxWkE0cmtQbWZpNkpnY0R2SFJid2ErallVZFp1OHNWNVpKMG1GWkhDN2VIMXY0dTNqL1hSSGF1ME5rVWJ6VXRENmpoSkxRZlYyN2pWOXFCSkJmMzZVWFRTZTRSY09zeDdPM0dlZ3BDUEozVVYvT1NlMlg2dmxjOHJ2MnEzb2RMQzd3K1Fjdm1IeUoycVVXL21OeGE5b0V0SUVzSUMzT0dCcnZXdHRSWnVqRnQxYVlEaHA3RjlMR2U5Q2pxZEppdVBmVmZhWEFwZ3dYZGFaODdlV28rVTljeXBick5GbzZEaTRkZU04cEEvQXpPNVJadjZVdVVUdUprU1VRNTU5K2NVNWlNdW9aeXhueDdtYmhSQVFLWHFPTzZGeFl6K0kzMFRUK1pSb0plOXhNPQ,,--500",
-      "id": "SUB-JV-2025-247450",
-      "es_vivienda": true,
-      "municipio": "",
-      "provincia": "Málaga",
-      "cantidad_reclamada": "68.000,00 €",
-      "valor_subasta": "190.000,00 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "9.500,00 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-267856",
@@ -4191,23 +4127,6 @@
       "tasacion": "Ver valor de tasación en cada lote(los lotes se subastan de forma independiente)",
       "puja_minima": "Ver puja mínima de cada lote(adjudicación independiente)",
       "deposito": "Ver importe de consignación de cada lote(adjudicación independiente)"
-    },
-    {
-      "titulo": "SUBASTA SUB-JA-2026-268982",
-      "autoridad": "Sección Civil TI Málaga. Plz.n 18 - MALAGA",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]",
-      "descripcion": "FINCA REGISTRAL Nº 6248/A, inscrito en el Registro de la Propiedad Nº 1 de Málaga, TOMO 3121, LIBRO 796, FOLIO 177, ALTA 9",
-      "fecha_fin": "21/12/2026 18:00:00",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268982&idBus=cmN4VGgycVZtckZ2NG9jRk1pNGptTDRwbU9WekxaZ1BYeHpxSzZiSXBHY1ByUGVkejFxOFdReVRjOEErd0x3QkUxWkE0cmtQbWZpNkpnY0R2SFJid2ErallVZFp1OHNWNVpKMG1GWkhDN2VIMXY0dTNqL1hSSGF1ME5rVWJ6VXRENmpoSkxRZlYyN2pWOXFCSkJmMzZVWFRTZTRSY09zeDdPM0dlZ3BDUEozVVYvT1NlMlg2dmxjOHJ2MnEzb2RMQzd3K1Fjdm1IeUoycVVXL21OeGE5b0V0SUVzSUMzT0dCcnZXdHRSWnVqRnQxYVlEaHA3RjlMR2U5Q2pxZEppdVBmVmZhWEFwZ3dYZGFaODdlV28rVTljeXBick5GbzZEaTRkZU04cEEvQXpPNVJadjZVdVVUdUprU1VRNTU5K2NVNWlNdW9aeXhueDdtYmhSQVFLWHFPTzZGeFl6K0kzMFRUK1pSb0plOXhNPQ,,--500",
-      "id": "SUB-JA-2026-268982",
-      "es_vivienda": false,
-      "municipio": "",
-      "provincia": "Málaga",
-      "cantidad_reclamada": "2.304,05 €",
-      "valor_subasta": "49.264,23 €",
-      "tasacion": "153.500,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "2.463,21 €"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-269382",
