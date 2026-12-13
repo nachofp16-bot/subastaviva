@@ -1,24 +1,7 @@
 {
-  "generado": "2026-12-12T23:55:24.584887",
-  "fecha": "12/12/2026 23:55:24",
+  "generado": "2026-12-13T23:39:15.385842",
+  "fecha": "13/12/2026 23:39:15",
   "subastas": [
-    {
-      "titulo": "SUBASTA SUB-JA-2026-268205",
-      "autoridad": "Servicio de Gestión Subastas de València - VALENCIA",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 13/12/2026 a las 17:16:31]",
-      "descripcion": "URBANA: DIEZ.- VIVIENDA situada en la planta primera de un edificio sito en Montroy, con acceso por la Avenida Ausias March, número catorce. Es del tipo D1.\n          Señalada su puerta con el número cuatro. Distribuida en vestíbulo, pasillo, salón-comedor, solana, cocina, tres dormitorios, dos baños y armario. Tiene una superficie total construida de noventa y cuatro metros con setenta y cinco\n          decímetros cuadrados y útil según calificación provisional de ochenta y un metros con cuarenta y siete decímetros cuadrados.",
-      "fecha_fin": "13/12/2026 17:16:31",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268205&idBus=YnZzaUw5NmgrTG9zSGxNMWdVTW84RjhDc2dWK3U2cGpHM0h4cE82d3Nyakd1eEpBdkpsbGpEMVpoeXFubVI3TGhUem02ekZXSE5OUjRwRVFPdU9JL2FQcjNrdGhib1JZaXpSbk5LbVc5MjJvQkJScVIzeFpNbjVUTjEwbmdjSWlDQmdDR3ZCSkF4Wm1CQklpUk4vSWsxUHR0OGVQamlDN2RvcW5JdjVncGJNY2xmVzN2M29BODl5REVYaCs3enJZaFlENWp6Z1JjalNNa3JvdTNRRmNVdUNhc3FoVm9KYkNIRjVlb3ZlNWJqdHpaMFFPKzhRRXlobm0xNkhldURMSGZQa01HWkF5bEZXWFhMR3orM2dINDV1V2R4c1JwVWlacjRjYlBDSnNhbERWYi9qZ3RySW5pSlFnbmhLWWQrUUJQL21NQnVBWjNXeTBjbk8wUzcwSU5LYVVCWUxVeU45emJ6bnBEY2JRQm9jPQ,,--500",
-      "id": "SUB-JA-2026-268205",
-      "es_vivienda": true,
-      "municipio": "Montroy",
-      "provincia": "Valencia",
-      "cantidad_reclamada": "220.972,38 €",
-      "valor_subasta": "192.310,00 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "9.615,50 €"
-    },
     {
       "titulo": "SUBASTA SUB-JA-2024-237594",
       "autoridad": "SERVICIO COMUN GENERAL SUBASTAS - VALENCIA",
@@ -657,23 +640,6 @@
       "deposito": "1.750,00 €"
     },
     {
-      "titulo": "SUBASTA SUB-JA-2025-246146",
-      "autoridad": "JUZGADO 1 INSTANCIA 45 - MADRID",
-      "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 13/12/2026 a las 04:14:35]",
-      "descripcion": "FINCA REGISTRAL Nº2213  SITA EN C/BARCO Nº27 MADRID",
-      "fecha_fin": "13/12/2026 04:14:35",
-      "url": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2025-246146&idBus=NW5oQ0dSSTlWYUJKVDJzSHZKbFlKZWJ5RjVkRmhuV2tLaWZlM1ZXRFdINVp1eFlIUCtIZ3hzQWRESWxqampWb0JSTWViK3o5OExmMmZEbXNEVElYYVNOWlV1UDRXc0pZQjFrQnRSMEd6eUJRMFQvcVlqZlozdTEvTUtRL0Q5US9uaXlHR1RRNkQvRjMxYnhuQmYwSE1BT2orcVplT3A2RWJZMXV1NEZLb2w3YkVlbzg2Y21qMkNYczlFeTVWZThTK0thYzRiYkR5eXh4WFVTWkFwa0w2QmlCMGI4azZYUjZhUFp0eTIwLzJjWlVXWk8xaEZ2cEN2RThwektyUXNzaEtONnJOZGVISFIrenBBd2dDSmdxUkVmRWdoaDhZeXpKVFZiRURLdkR5UWc4RGFaR1NUZ3R5blpkN29PTktuVVJ4RTJhdC9FcEVtNUozMkVnOURUT1FFcHpJK2tUQ0Q0SFZGVXNmRyt6NlNzPQ,,--500",
-      "id": "SUB-JA-2025-246146",
-      "es_vivienda": false,
-      "municipio": "",
-      "provincia": "Madrid",
-      "cantidad_reclamada": "6.953,30 €",
-      "valor_subasta": "325.095,43 €",
-      "tasacion": "325.095,43 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "16.254,77 €"
-    },
-    {
       "titulo": "SUBASTA SUB-AT-2026-26R4186001368",
       "autoridad": "U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)",
       "estado_txt": "Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]",
@@ -937,12 +903,7 @@
       "id": "SUB-JV-2026-268676",
       "es_vivienda": true,
       "municipio": "",
-      "provincia": "Madrid",
-      "cantidad_reclamada": "0,00 €",
-      "valor_subasta": "543.326,00 €",
-      "tasacion": "543.326,00 €",
-      "puja_minima": "380.328,20 €",
-      "deposito": "27.166,30 €"
+      "provincia": "Madrid"
     },
     {
       "titulo": "SUBASTA SUB-NH-2026-1666078",
@@ -2175,7 +2136,11 @@
       "id": "SUB-AT-2026-26R0886001371",
       "es_vivienda": true,
       "municipio": "",
-      "provincia": "Barcelona"
+      "provincia": "Barcelona",
+      "valor_subasta": "18.206,45 €",
+      "tasacion": "18.206,45 €",
+      "puja_minima": "1.820,64 €",
+      "deposito": "910,32 €"
     },
     {
       "titulo": "SUBASTA SUB-AT-2026-26R0886001432",
@@ -2187,7 +2152,11 @@
       "id": "SUB-AT-2026-26R0886001432",
       "es_vivienda": true,
       "municipio": "Vilafranca Del Penedes-Barcelona",
-      "provincia": "Barcelona"
+      "provincia": "Barcelona",
+      "valor_subasta": "63.453,66 €",
+      "tasacion": "63.453,66 €",
+      "puja_minima": "6.345,37 €",
+      "deposito": "3.172,68 €"
     },
     {
       "titulo": "SUBASTA SUB-AT-2026-26R2886001651",
@@ -2368,12 +2337,7 @@
       "id": "SUB-JA-2026-268700",
       "es_vivienda": false,
       "municipio": "",
-      "provincia": "Barcelona",
-      "cantidad_reclamada": "160.552,34 €",
-      "valor_subasta": "165.940,00 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "8.297,00 €"
+      "provincia": "Barcelona"
     },
     {
       "titulo": "SUBASTA SUB-JA-2026-268808",
@@ -3789,12 +3753,7 @@
       "id": "SUB-JA-2026-269826",
       "es_vivienda": true,
       "municipio": "Calle Miguel Servet",
-      "provincia": "Alicante",
-      "cantidad_reclamada": "109.101,77 €",
-      "valor_subasta": "100.845,55 €",
-      "tasacion": "0,00 €",
-      "puja_minima": "Sin puja mínima",
-      "deposito": "5.042,27 €"
+      "provincia": "Alicante"
     },
     {
       "titulo": "SUBASTA SUB-JV-2026-269240",
